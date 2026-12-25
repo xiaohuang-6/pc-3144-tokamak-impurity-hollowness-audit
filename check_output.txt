@@ -1,0 +1,11 @@
+[PASS] 1_hygiene_and_hashes: OK (gz_sha=e4ae20bd0be0 cpp_sha=c4372a276e7b leak_hits=0 pyc=0)
+[PASS] 2_archive_forensics: OK (4096/4096 failed=0 max|bal|=4.885e-15 c7_gap_up=0.2903 up_vs_sg=0.1031)
+[PASS] 3_legacy_repro: OK (d_amp=2.08e-10 d_f0=2.90e-09 d_f63=4.76e-10)
+[PASS] 4_hollowness_thresholds: OK (b=0: a_c=0.904162 a_glob=2.110024; b=1: a_c=0.272243 a_glob=0.941167)
+[PASS] 5_upwind_and_sg_exact: OK (max_sg_ratio=9.04e-14 max_up_id=7.98e-14 py_vs_cpp=2.55e-12 max|bal|=7.83e-13)
+[PASS] 6_spatial_convergence: OK (up_rate=1.97x sg_mid_rate=4.00x max_sg_exact=2.31e-12)
+[PASS] 7_temporal_convergence: OK (be_rate=2.00x cn_rate=4.01x)
+[PASS] 8_cfl_stability: OK (dt_crit=0.004990 euler_min@1.2x=-1.15e+05 sg_be_all_pos=True)
+[PASS] 9_slab_vs_cyl: OK (shape_diff=2.16e-13 j11=3.831705970 ratio_num=1.487537 th=1.487595)
+[PASS] 10_ou_jensen_crossover: OK (eps=0.1: D_h_th=0.99605 D_log[0.99990->0.99609] D_mean_th=0.99634; eps=0.5: D_h_th=0.89443 D_log[0.99755->0.90106] D_mean_th=0.91251)
+VERIFY_SUMMARY: 10/10 passed
